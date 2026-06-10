@@ -26,6 +26,7 @@ img {
   display: block;
   width: 100%;
   height: auto;
+  background: linear-gradient(135deg, #e9efff 0%, #f5f8ff 100%);
 }
 
 .page-shell {
@@ -127,6 +128,9 @@ img {
 .timeline-card img {
   object-fit: cover;
   aspect-ratio: 16 / 10;
+  min-height: 200px;
+  width: 100%;
+  display: block;
 }
 
 .card-copy {
