@@ -1,6 +1,31 @@
 # Intel Sustainability Timeline
 
-A responsive, interactive timeline showcasing Intel's sustainability milestones and environmental commitments. Features smooth animations, hover reveals, and mobile-optimized design.
+A comprehensive, interactive timeline showcasing Intel's evolution from founding in 1968 through 2025 and beyond. Highlights technological breakthroughs in energy efficiency, manufacturing innovation, and environmental stewardship that drive a greener digital future.
+
+## Features
+
+✨ **57-Year Journey** - From Intel's founding to next-gen sustainable computing  
+✨ **Technical Depth** - Covers Moore's Law, process node efficiency, water recycling, AI optimization, and more  
+✨ **Responsive Design** - Adapts to all screen sizes with smooth animations  
+✨ **Environmental Focus** - Emissions management, renewable energy, circular economy, and carbon neutrality goals  
+✨ **Interactive Cards** - Hover reveals, scroll snapping, and keyboard-accessible navigation  
+✨ **Intel-Inspired Style** - Professional color scheme and polished typography
+
+## Timeline Highlights
+
+| Era | Focus | Key Innovations |
+|-----|-------|-----------------|
+| **1968** | Foundation | Moore's Law & semiconductor miniaturization |
+| **1980s-1990s** | Compliance | VOC reduction, wastewater treatment |
+| **2000-2009** | Water | Ultrapure water systems, closed-loop cooling |
+| **2010-2015** | Efficiency | 22nm/14nm nodes, 40-50% energy improvement per generation |
+| **2016-2019** | Renewable | Power Purchase Agreements, grid-scale solar |
+| **2020** | Commitment | Net-zero 2030 goal, IDM 2.0 fab designs |
+| **2021** | Advanced Treatment | Water positivity targets, 7nm/3nm nodes |
+| **2022** | Circularity | Sustainable materials, e-waste recycling |
+| **2023** | Thermal Management | 3D materials, power gating, frequency scaling |
+| **2024** | AI Optimization | ML-driven fab efficiency (15-20% improvement) |
+| **2025+** | Next-Gen | Photonic interconnects, carbon-negative pathways |
 
 ## 🚀 Deployment on GitHub Pages
 
@@ -22,20 +47,29 @@ A responsive, interactive timeline showcasing Intel's sustainability milestones 
 
 ### Files Included
 
-- `index.html` - Main webpage
-- `styles.css` - Styling with responsive design
+- `index.html` - Main webpage with expanded 11-card timeline
+- `styles.css` - Responsive design with Intel-inspired styling
 - `script.js` - Interactive timeline functionality
-- `.nojekyll` - Tells GitHub Pages to bypass Jekyll processing
+- `.nojekyll` - Bypasses Jekyll processing for GitHub Pages
 - `README.md` - This file
 
 ### Local Preview
 
-Open `index.html` in your browser to view the responsive timeline, card hover interactions, scroll snapping, and Intel-inspired styling.
+Open `index.html` in your browser to preview the timeline locally.
 
-### Features
+## Technical Sustainability Topics Covered
 
-✨ Responsive design that adapts to all screen sizes  
-✨ Smooth hover reveals and animations  
-✨ Scroll snapping for better UX  
-✨ Intel-inspired color scheme and typography  
-✨ Accessible card navigation with keyboard support
+- **Process Technology**: Moore's Law, nanometer node transitions (22nm → 14nm → 7nm → 3nm)
+- **Manufacturing**: Clean air systems, VOC reduction, wastewater treatment, precision engineering
+- **Water Conservation**: Recirculating systems, ultrapure treatment, closed-loop cooling
+- **Energy Efficiency**: Reduced voltage requirements, leakage current minimization, power scaling
+- **Renewable Energy**: Power Purchase Agreements (PPAs), on-site generation, grid-scale projects
+- **Carbon Management**: Net-zero targets, Scope 1/2/3 emissions, waste heat recovery
+- **Advanced Manufacturing**: AI/ML optimization, predictive maintenance, yield improvements
+- **Circular Economy**: Product take-back programs, recyclable packaging, e-waste recycling
+- **Thermal Management**: 3D thermal interface materials, dynamic frequency scaling
+- **Next-Gen Computing**: Photonic interconnects, silicon-on-insulator (SOI), quantum efficiency
+
+---
+
+Built with HTML, CSS, and JavaScript for a responsive, accessible web experience.
