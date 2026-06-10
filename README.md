@@ -1,2 +1,4 @@
 # Intel_Sustainability_Timeline_Project
-This a project dedicated to highlighting Intel’s (c) sustainability goals in a timeline format  of an interactive webpage
+This is a project dedicated to highlighting Intel’s sustainability goals in a timeline format with an interactive webpage.
+
+Open `index.html` in a browser to view the responsive timeline, card hover interactions, scroll snapping, and Intel-inspired styling.
