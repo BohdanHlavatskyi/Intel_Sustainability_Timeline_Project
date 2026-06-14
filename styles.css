@@ -43,6 +43,31 @@ img {
   margin-bottom: 32px;
 }
 
+.hero-top {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .hero-top {
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+  }
+}
+
+.language-switcher {
+  max-width: 260px;
+  min-width: 220px;
+}
+
+.language-help {
+  margin-top: 0.5rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
 .eyebrow {
   display: inline-flex;
   align-items: center;
@@ -66,6 +91,78 @@ img {
   font-size: 1.05rem;
   line-height: 1.85;
   color: var(--muted);
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.feature-section {
+  margin-bottom: 36px;
+}
+
+.feature-card {
+  border: 1px solid rgba(16, 42, 67, 0.12);
+  border-radius: 24px;
+  box-shadow: var(--shadow);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 30px 60px rgba(16, 42, 67, 0.12);
+}
+
+.feature-title {
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.feature-icon {
+  font-size: 1.35rem;
+}
+
+.subscribe-section {
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid rgba(16, 42, 67, 0.08);
+  border-radius: 28px;
+  padding: 32px;
+  margin-top: 32px;
+}
+
+.subscribe-section h2 {
+  margin-top: 0.5rem;
+}
+
+.subscribe-form .btn {
+  width: fit-content;
+}
+
+#subscribe-status {
+  min-height: 1.4rem;
+  color: #084298;
+}
+
+.footer {
+  border-top: 1px solid rgba(16, 42, 67, 0.1);
+  margin-top: 32px;
+  color: var(--muted);
+}
+
+.footer a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.footer a:hover,
+.footer a:focus-visible {
+  text-decoration: underline;
 }
 
 .timeline-section {
@@ -218,6 +315,45 @@ img {
   .timeline-card {
     border-radius: 24px;
   }
+}
+
+html[dir="rtl"] {
+  direction: rtl;
+}
+
+html[dir="rtl"] .hero-top {
+  flex-direction: column;
+}
+
+@media (min-width: 768px) {
+  html[dir="rtl"] .hero-top {
+    flex-direction: row-reverse;
+  }
+}
+
+html[dir="rtl"] .hero,
+html[dir="rtl"] .timeline-intro,
+html[dir="rtl"] .card-copy,
+html[dir="rtl"] .feature-card,
+html[dir="rtl"] .subscribe-section,
+html[dir="rtl"] .footer {
+  text-align: right;
+}
+
+html[dir="rtl"] .hero-actions {
+  justify-content: flex-end;
+}
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
 }
 
 ::selection {
